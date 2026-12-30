@@ -33,10 +33,10 @@ import requests
 # ──────────────────────────── CONFIG ────────────────────────────
 HERE = os.path.dirname(os.path.abspath(__file__))
 BOT_TOKEN = os.getenv("BOT_TOKEN", "").strip()
-ADMIN_IDS = {int(x) for x in re.split(r"[,\s]+", os.getenv("ADMIN_IDS", "")) if x.strip().isdigit()}
+ADMIN_IDS = {int(x) for x in re.split(r"[,\s]+", os.getenv("6173483295", "")) if x.strip().isdigit()}
 ADMIN_USERNAMES = {
     x.strip().lstrip("@").lower()
-    for x in re.split(r"[,\s]+", os.getenv("ADMIN_USERNAMES", ""))
+    for x in re.split(r"[,\s]+", os.getenv("chunhiu202", ""))
     if x.strip()
 }
 TIK_PY = os.path.join(HERE, "tik.py")
