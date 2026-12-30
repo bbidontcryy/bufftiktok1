@@ -1,0 +1,36 @@
+services:
+  - type: web
+    name: tiktok-boost-bot
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: python app.py
+    healthCheckPath: /health
+    autoDeploy: true
+    envVars:
+      - key: BOT_TOKEN
+        sync: false
+      - key: ADMIN_IDS
+        sync: false
+      - key: ADMIN_USERNAMES
+        sync: false
+      - key: CAPMONSTER_API_KEY
+        sync: false
+      - key: EZSOLVER_URL
+        sync: false
+      - key: TIK_TURNSTILE
+        value: auto
+      - key: TIK_TOKEN
+        sync: false
+      - key: TIK_COOKIE
+        sync: false
+      - key: MAX_JOBS
+        value: "2"
+      - key: TIK_WORKERS
+        value: "30"
+      - key: TIK_CONCURRENCY
+        value: "2"
+      - key: COOLDOWN_SEC
+        value: "60"
+      - key: PYTHON_VERSION
+        value: "3.11.9"
